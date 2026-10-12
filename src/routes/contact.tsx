@@ -81,6 +81,15 @@ function ContactPage() {
                 sstc.co.ke
               </a>
             </div>
+            <div>
+              <h2 className="label-caps mb-4 text-outline">Postal &amp; Physical Address</h2>
+              <address className="not-italic text-body-lg leading-relaxed text-on-surface-variant">
+                P.O. Box 168–50102<br />
+                Mumias–Matawa Road<br />
+                Mumias, Kakamega County<br />
+                Kenya
+              </address>
+            </div>
             <div className="group relative mt-8 aspect-[4/5] w-full overflow-hidden border border-outline-variant/30">
               <div
                 className="h-full w-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
