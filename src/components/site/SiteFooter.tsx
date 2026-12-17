@@ -46,10 +46,8 @@ export function SiteFooter() {
             </li>
             <li className="text-surface-variant/80 not-italic">
               <address className="not-italic leading-relaxed">
-                P.O. Box 168–50102<br />
-                Mumias–Matawa Road<br />
-                Mumias, Kakamega County<br />
-                Kenya
+                2nd Floor, Geomarc Business Centre<br />
+                Suite 206
               </address>
             </li>
           </ul>
