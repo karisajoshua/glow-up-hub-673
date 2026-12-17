@@ -121,7 +121,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           slogan: "Shaping Green Practice",
           description:
             "SustainaSpace Training Center (S-STC) delivers sustainability and green skills training that turns professional competence into Green Practice.",
-          address: { "@type": "PostalAddress", addressCountry: "KE" },
+          address: { "@type": "PostalAddress", streetAddress: "2nd Floor, Geomarc Business Centre, Suite 206", addressCountry: "KE" },
         }),
       },
     ],
